@@ -2,8 +2,10 @@ package com.foursys.cliente.adapter.out.persistence;
 
 import com.foursys.cliente.application.port.out.ClientRepositoryPort;
 import com.foursys.cliente.domain.model.ClientUser;
-import java.util.List;
 import org.springframework.stereotype.Component;
+
+import java.util.List;
+import java.util.Optional;
 
 @Component
 public class ClientUserRepository implements ClientRepositoryPort {
@@ -22,5 +24,15 @@ public class ClientUserRepository implements ClientRepositoryPort {
     @Override
     public List<ClientUser> findAll() {
         return clientUserJPARepository.findAll();
+    }
+
+    @Override
+    public Optional <ClientUser> findById(String id) {
+        return clientUserJPARepository.findById(id);
+    }
+
+    @Override
+    public void deleteById(String uuid) {
+        clientUserJPARepository.deleteById(uuid);
     }
 }
