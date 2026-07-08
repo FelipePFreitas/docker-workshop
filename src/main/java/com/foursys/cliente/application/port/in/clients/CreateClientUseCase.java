@@ -1,4 +1,4 @@
-package com.foursys.cliente.application.port.in;
+package com.foursys.cliente.application.port.in.clients;
 
 import com.foursys.cliente.domain.dto.ClientUserDTO;
 import com.foursys.cliente.domain.model.ClientUser;

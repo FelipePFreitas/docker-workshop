@@ -30,6 +30,8 @@ public class ClientUser {
 
     private String cep;
 
+    private String phone;
+
     @Embedded
     @AttributeOverrides({
             @AttributeOverride(name = "street", column = @Column(name = "address_street")),
